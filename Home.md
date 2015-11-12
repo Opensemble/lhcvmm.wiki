@@ -1,5 +1,5 @@
-LHC::VMM
-Large Hadron Collider Visual Music Machine
+### LHC::VMM
+### Large Hadron Collider Visual Music Machine
 (Título a modificar provisorio hasta que definamos la colaboración con ATLAS y el tema de la obra)
 
 Un proyecto de opensemble.org
