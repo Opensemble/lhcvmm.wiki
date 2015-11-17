@@ -16,13 +16,3 @@ Fulldome es un formato de proyección en cúpulas que, si bien viene siendo expl
 
 El “Taller Fulldome – UVM 2015/2016” surge como una acción específica en el marco de dos proyectos internacionales: “Understanding Visual Music” y “Balance - Unbalance”.
 
-**Equipo** (confirmados hasta el momento) 
-
-* Mauro Zannoli (música y programación)
-* Matías Zabaljáuregui (música y programación)
-* Leonardo Zimmerman (visuales y programación)
-* Diego Dorado (visuales y programación)
-* Martín Tripiana (científico CERN)
-* Alejandro Santos (ingeniero CERN)
-* Pablo Riera (físico y programación)
-* Ezequiel Colombo (artista multimedia)
